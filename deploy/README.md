@@ -178,4 +178,5 @@ A fresh install needs none of this.
 | The Integrations button is still there | The Code Interpreter is still on: "Once: turn off the Code Interpreter" above |
 | A reply ignores "draw…" or "search…" | The classifier failed or took over 4 s, so the turn was plain chat (the log says `classifier failed`). Ask again, or say "generate an image of…" |
 | "Running the code…" and then an answer without results | The browser couldn't run the Python (tab closed, or Pyodide still loading on a slow phone): ask again with the chat open |
+| A chat drops back to the home page, and the server gets hundreds of requests | Since Open WebUI 0.14 live connections work only at the address in Admin → Settings → General → WebUI URL: open the chat there, not by the server's IP and port |
 | `[load_functions] … FAILED` in the log | Usually the admin password differs between the app and the file (see above) |
